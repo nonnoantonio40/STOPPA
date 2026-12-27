@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#104b32">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./icons/icon-192.png">
+<title>STOPPA – Calcolatore rapido</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main class="table">
+<header><h1>STOPPA</h1><p>CALCOLATORE RAPIDO</p></header>
+<section class="score" aria-label="Punteggio totale" aria-live="polite" aria-atomic="true">
+<p>PUNTEGGIO TOTALE</p><output id="score">0</output><p id="status">0 di 3 carte</p>
+</section>
+<div class="hand" id="hand" aria-label="Carte selezionate"></div>
+<p class="instruction">Seleziona le carte dello stesso palo</p>
+<div class="deck" id="deck" aria-label="Carte disponibili"></div>
+<p id="sum" aria-live="polite"></p>
+<button type="button" class="reset" id="reset"><span aria-hidden="true">↻</span> NUOVA MANO</button>
+<p class="legend">A = Asso · F = Fante · C = Cavallo · R = Re</p>
+<p id="offline" class="offline" role="status"></p>
+</main>
+</body></html>
